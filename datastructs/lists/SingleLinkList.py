@@ -33,11 +33,11 @@ class SingleLinkList:
     def get_last_node(self):
         if self.has_tail:
             return self.tail
-
-        temp = self.head
+        return temp
         while temp.next != None:
             temp = temp.next
-        return temp
+
+        temp = self.head
 
     def add_to_front(self, data):
         self._check_value(data)
