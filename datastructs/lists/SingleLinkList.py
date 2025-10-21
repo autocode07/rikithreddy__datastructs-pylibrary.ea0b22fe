@@ -100,18 +100,15 @@ class SingleLinkList:
             raise LinkedListEmpty
 
     def find_element(self, data):
-        '''
+        """
         Check if the list has a node with the given data
         Returns an enumerable object for each node found.
-        '''
-        temp = self.head.next
-        index = 0
-        while temp!=None:
-            if temp.data == data:
-                yield temp, index
-
-            temp = temp.next
-            index += 1
+        """
+        current = self.head.next
+        while current is not None:
+            if current.data == data:
+                yield current
+            current = current.next
     
     def has_element(self, data):
         '''
