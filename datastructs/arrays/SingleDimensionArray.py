@@ -39,6 +39,7 @@ class SingleDimensionArray:
                 raise InvalidArrayInitializerSize
     
     def get(self, index):
+        """TODO: Implement this function"""
         self._check_index(index)
         return self.array[index].data
 
