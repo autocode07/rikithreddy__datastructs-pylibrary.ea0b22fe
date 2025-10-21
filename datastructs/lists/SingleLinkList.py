@@ -80,12 +80,6 @@ class SingleLinkList:
 
         self.len += 1
 
-        if self.list_empty():
-            self.head.next = node
-            if self.has_tail:
-                self.tail = node
-            return
-
         if self.has_tail:    
             self.tail.next = node
             self.tail = node
