@@ -12,7 +12,8 @@ class ListStack:
         self.elem_type = elem_type
 
     def stack_empty(self):
-        return self.stack.list_empty()
+        """TODO: Implement this function"""
+        return self.top.next is None
     
     def top_elem(self):
         if self.stack_empty():
