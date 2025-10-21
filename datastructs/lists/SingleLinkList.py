@@ -31,8 +31,6 @@ class SingleLinkList:
         return True if self.len == 0 else False
 
     def get_last_node(self):
-        if self.has_tail:
-            return self.tail
 
         temp = self.head
         while temp.next != None:
