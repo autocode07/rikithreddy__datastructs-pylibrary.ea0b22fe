@@ -35,8 +35,6 @@ class SingleLinkList:
             return self.tail
 
         temp = self.head
-        while temp.next != None:
-            temp = temp.next
         return temp
 
     def add_to_front(self, data):
